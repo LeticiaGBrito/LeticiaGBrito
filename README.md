@@ -56,5 +56,5 @@ No meu portfólio, apresento relatos sobre:
 Estou aberta a oportunidades como **QA Sênior, QA Engineer e Engenheira de Automação de Testes**, com preferência por trabalho remoto.
 
 - 🌐 [Portfólio](https://leticiagbrito.github.io/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/leticia-gon%C3%A7alves-brito-garcia-soares-a5152715b/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/leticiagbgsoares/)
 - ✉️ [leticiagbgs32@gmail.com](mailto:leticiagbgs32@gmail.com)
